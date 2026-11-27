@@ -1,0 +1,6 @@
+{
+  "name": "CardPress Studio",
+  "description": "Precision ID card template designer, 5-card batch editor, and horizontally mirrored A4 300 DPI print sheet generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
